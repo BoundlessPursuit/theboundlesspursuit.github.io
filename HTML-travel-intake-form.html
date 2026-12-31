@@ -564,10 +564,10 @@
     <path d="M 30 120 Q 180 60 320 110 Q 450 155 600 80" fill="none" stroke="#1b2a4a" stroke-width="0.7" stroke-dasharray="4,5" opacity="0.1"/>
 
     <!-- Plane trail swoosh (gold) -->
-    <path d="M 110 255 Q 280 160 500 170 Q 680 178 870 70" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.65"/>
+    <path id="planeTrailPath" d="M 110 255 Q 280 160 500 170 Q 680 178 870 70" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.65"/>
 
     <!-- Airplane icon at end of trail — larger and cleaner -->
-    <g transform="translate(872,66) rotate(-28)">
+    <g id="headerPlane" transform="translate(872,66) rotate(60)">
       <!-- fuselage -->
       <ellipse cx="0" cy="0" rx="3" ry="11" fill="#c9a84c" opacity="0.95"/>
       <!-- main wings -->
@@ -1052,6 +1052,18 @@
 </div>
 
 <script>
+  // Keep the header plane icon aligned with its trail, in case the trail path is ever edited
+  (function() {
+    const path = document.getElementById('planeTrailPath');
+    const plane = document.getElementById('headerPlane');
+    if (!path || !plane) return;
+    const len = path.getTotalLength();
+    const end = path.getPointAtLength(len);
+    const justBefore = path.getPointAtLength(Math.max(0, len - 2));
+    const angle = Math.atan2(end.y - justBefore.y, end.x - justBefore.x) * (180 / Math.PI) + 90;
+    plane.setAttribute('transform', `translate(${end.x.toFixed(1)},${end.y.toFixed(1)}) rotate(${angle.toFixed(1)})`);
+  })();
+
   // Progress tracking
   function updateProgress() {
     const form = document.getElementById('intakeForm');
