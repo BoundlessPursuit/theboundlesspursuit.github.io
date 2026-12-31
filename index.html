@@ -703,6 +703,18 @@
     align-items: start;
   }
   .contact-info { }
+  .contact-card-link {
+    display: block; text-decoration: none; text-align: center; cursor: pointer;
+    background: rgba(255,255,255,0.55);
+    border: 1px solid rgba(201,168,76,0.35); border-top: 2px solid var(--gold);
+    padding: 64px 44px;
+    transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+  }
+  .contact-card-link:hover {
+    background: rgba(255,255,255,0.85); border-color: rgba(201,168,76,0.8);
+    box-shadow: 0 10px 30px rgba(201,168,76,0.18);
+  }
+  .contact-card-link:hover .btn-primary { background: var(--navy-deep); }
   .contact-detail {
     display: flex;
     gap: 18px;
@@ -1545,12 +1557,11 @@
       </div>
 
       <div class="reveal" style="transition-delay:0.15s;">
-        <div style="background:rgba(255,255,255,0.55); border:1px solid rgba(201,168,76,0.35); border-top:2px solid var(--gold); padding:56px 44px; text-align:center;">
+        <a href="https://app.tern.travel/public/forms/zItjrWe_8ctN883rCtMNww/responses/new" target="_blank" rel="noopener" class="contact-card-link">
           <h3 class="display-heading" style="font-size:34px; margin-bottom:16px;">Send us a <em>message</em></h3>
-          <div class="section-rule" style="margin:0 auto 24px;"></div>
-          <p class="body-text" style="margin-bottom:32px;">Share a few details through our secure form, and we will be in touch within 48 hours.</p>
-          <a href="https://app.tern.travel/public/forms/zItjrWe_8ctN883rCtMNww/responses/new" target="_blank" rel="noopener" class="btn-primary">Send a Message</a>
-        </div>
+          <div class="section-rule" style="margin:0 auto 32px;"></div>
+          <span class="btn-primary">Send a Message</span>
+        </a>
       </div>
     </div>
   </div>
