@@ -456,7 +456,7 @@
   .service-list { display: flex; flex-direction: column; gap: 0; }
   .service-item {
     display: grid;
-    grid-template-columns: 64px 1fr auto;
+    grid-template-columns: 64px 1fr;
     align-items: center;
     gap: 32px;
     padding: 32px 0;
@@ -467,8 +467,6 @@
     cursor: default;
   }
   .service-item:first-child { border-top: 1px solid var(--rule); }
-  .service-item:hover .service-name { color: var(--gold); }
-  .service-item:hover .service-arrow { transform: translateX(6px); color: var(--gold); }
   .service-num {
     font-family: 'Cormorant Garamond', serif;
     font-size: 13px;
@@ -1210,7 +1208,6 @@
           <div class="service-name">Bespoke Itinerary Planning</div>
           <div class="service-desc">Custom day-by-day travel plans designed around your exact wishes — activities, dining, pace, and meaningful moments built in from the start.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
       <div class="service-item">
         <span class="service-num">02</span>
@@ -1218,7 +1215,6 @@
           <div class="service-name">Accommodation Curation</div>
           <div class="service-desc">Handpicked hotels, private villas, boutique retreats, and eco lodges — each selected with care and matched to your style and budget.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
       <div class="service-item">
         <span class="service-num">03</span>
@@ -1226,7 +1222,6 @@
           <div class="service-name">Flights & Class of Service</div>
           <div class="service-desc">Economy to private aviation, we manage bookings, loyalty program strategy, preferred seats, and routing for the smoothest journey possible.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
       <div class="service-item">
         <span class="service-num">04</span>
@@ -1234,7 +1229,6 @@
           <div class="service-name">Experiences & Excursions</div>
           <div class="service-desc">Exclusive access to culinary tours, private guides, wildlife safaris, yacht charters, and once-in-a-lifetime encounters around the globe.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
       <div class="service-item">
         <span class="service-num">05</span>
@@ -1242,7 +1236,6 @@
           <div class="service-name">Ground Transfers & Logistics</div>
           <div class="service-desc">Private drivers, airport transfers, train passes, and every detail in between — handled with care so you can focus on the experience.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
       <div class="service-item">
         <span class="service-num">06</span>
@@ -1250,7 +1243,6 @@
           <div class="service-name">Special Occasion Design</div>
           <div class="service-desc">Honeymoons, proposals, milestone birthdays, anniversaries — we orchestrate the personal touches that transform a trip into a life event.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
       <div class="service-item">
         <span class="service-num">07</span>
@@ -1258,7 +1250,6 @@
           <div class="service-name">Winter Sport & Ski Travel</div>
           <div class="service-desc">From the European Alps to world-class North American resorts — we handle ski-in/ski-out accommodations, lift passes, equipment rentals, and resort transfers so you can focus on the mountain.</div>
         </div>
-        <span class="service-arrow">→</span>
       </div>
     </div>
   </div>
