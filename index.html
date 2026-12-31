@@ -871,6 +871,7 @@
     transition: color 0.2s;
   }
   .footer-col ul li a:hover { color: var(--parchment); }
+  .footer-legal { font-size:11px; color:rgba(242,235,224,0.35); letter-spacing:0.03em; width:100%; text-align:center; padding-bottom:16px; }
   .footer-bottom {
     border-top: 1px solid rgba(255,255,255,0.08);
     padding-top: 28px;
@@ -1455,12 +1456,18 @@
       <h2 class="display-heading">Words from those <em>who've pursued</em></h2>
       <div class="section-rule"></div>
     </div>
+    <!--
+      HOW TO ADD A REVIEW
+      Copy one whole "test-card" block below, paste it after the last one,
+      and change the quote, stars, name and trip. Two or three cards sit side by side.
+    -->
     <div class="test-grid" style="grid-template-columns: 1fr;">
       <div class="test-card reveal" style="text-align:center; padding: 60px 48px; border-top: 2px solid var(--gold); max-width: 680px; margin: 0 auto;">
-        <div style="font-size: 32px; color: var(--gold); margin-bottom: 24px;">✦</div>
-        <p class="test-quote" style="font-size: 22px; line-height: 1.7; color: var(--navy);">"Our story is just beginning and so is yours. Be among the first to experience Boundless Pursuit."</p>
+        <div class="test-stars" style="position:static; font-size:16px; margin-bottom:24px;">★★★★★</div>
+        <p class="test-quote" style="font-size: 22px; line-height: 1.7; color: var(--navy);">"Thank you to Boundless Pursuit for making my first experience with a travel agency easy, seamless and fun! The attention to detail from start to finish felt like an elevated experience. I would highly recommend this to everyone who is looking to book any type of trip!"</p>
         <div class="test-divider" style="margin: 24px auto;"></div>
-        <p style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);">Your adventure awaits</p>
+        <div class="test-name">Kate</div>
+        <div class="test-trip">Vancouver &amp; Victoria, Canada</div>
       </div>
     </div>
   </div>
@@ -1611,6 +1618,7 @@
         </ul>
       </div>
     </div>
+    <div class="footer-legal">California Seller of Travel Registration No. 2151995-50 (Fora Travel)</div>
     <div class="footer-bottom">
       <span class="footer-copy">© 2026 Boundless Pursuit. All rights reserved.</span>
       <div class="footer-sub-links">
