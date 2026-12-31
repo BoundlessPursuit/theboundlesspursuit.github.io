@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Boundless Pursuit</title>
+<meta name="description" content="How Boundless Pursuit collects, uses and protects your personal information.">
+<meta property="og:title" content="Privacy Policy — Boundless Pursuit">
+<meta property="og:description" content="How Boundless Pursuit collects, uses and protects your personal information.">
+<meta property="og:url" content="https://www.theboundlesspursuit.com/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boundless Pursuit">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://www.theboundlesspursuit.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.theboundlesspursuit.com/og-image.jpg">
+<meta name="twitter:title" content="Privacy Policy — Boundless Pursuit">
+<meta name="twitter:description" content="How we collect, use and protect your personal information.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:        #1a1714;
+    --navy:       #1b2a4a;
+    --navy-deep:  #152038;
+    --parchment:  #f2ebe0;
+    --cream:      #f7f2e8;
+    --warm-white: #faf7f1;
+    --sand:       #d4c4a0;
+    --gold:       #c9a84c;
+    --gold-light: #e2c97e;
+    --muted:      #7a7168;
+    --rule:       #ddd5c4;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: var(--cream);
+    color: var(--navy);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 48px;
+    height: 68px;
+    background: rgba(247, 242, 232, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 600;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--navy); text-decoration: none;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .nav-brand .bp-mono {
+    width: 34px; height: 34px;
+    border: 1.5px solid var(--gold); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 600; color: var(--navy);
+    letter-spacing: -1px; flex-shrink: 0;
+  }
+  .nav-links {
+    display: flex; align-items: center; gap: 36px; list-style: none;
+  }
+  .nav-links a {
+    font-size: 11px; font-weight: 500; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--muted); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-links a.active { color: var(--navy); }
+  .nav-cta {
+    background: var(--navy) !important; color: var(--parchment) !important;
+    padding: 10px 22px; font-size: 10px !important; letter-spacing: 0.22em !important;
+  }
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+  .nav-toggle span { display: block; width: 22px; height: 1.5px; background: var(--navy); margin: 5px 0; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 50vh;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 120px 24px 80px;
+    position: relative; overflow: hidden;
+    background-color: #f0e9d8;
+    background-image:
+      radial-gradient(ellipse 220px 160px at 10% 60%, rgba(107,143,168,0.20) 0%, transparent 70%),
+      radial-gradient(ellipse 200px 120px at 75% 35%, rgba(107,143,168,0.16) 0%, transparent 70%),
+      radial-gradient(ellipse 160px 120px at 2% 98%, rgba(27,42,74,0.18) 0%, transparent 65%),
+      linear-gradient(160deg, #ede4ce 0%, #f2ead8 40%, #ede0c4 100%);
+    border-bottom: 3px solid var(--gold);
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 80px;
+    background: linear-gradient(to bottom, transparent, var(--cream));
+    pointer-events: none;
+  }
+  .hero-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .hero-content { position: relative; z-index: 2; max-width: 620px; }
+  .hero-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(44px, 8vw, 78px);
+    font-weight: 600; color: var(--navy);
+    letter-spacing: 0.08em; line-height: 1;
+    text-shadow: 2px 3px 16px rgba(27,42,74,0.10);
+    opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+  }
+  .hero-rule-row {
+    display: flex; align-items: center; justify-content: center;
+    gap: 14px; margin: 18px auto 20px; max-width: 360px;
+    opacity: 0; animation: fadeUp 0.8s 0.35s forwards;
+  }
+  .hero-rule-row .line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .hero-rule-row .line:last-child { background: linear-gradient(90deg, var(--gold), transparent); }
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(16px, 2.5vw, 22px);
+    font-weight: 300; font-style: italic;
+    color: var(--navy); letter-spacing: 0.04em; line-height: 1.6;
+    opacity: 0; animation: fadeUp 0.8s 0.5s forwards;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  /* ── SHARED ── */
+  .section-inner { max-width: 860px; margin: 0 auto; padding: 0 32px; }
+  .eyebrow {
+    font-size: 10px; font-weight: 500; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 14px;
+  }
+  .display-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(30px, 4.5vw, 50px);
+    font-weight: 400; color: var(--navy); line-height: 1.15;
+  }
+  .display-heading em { font-style: italic; color: var(--gold); }
+  .section-rule {
+    width: 48px; height: 1px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    margin: 22px 0;
+  }
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ── INTRO STRIP ── */
+  .intro-strip {
+    background: var(--navy); padding: 28px 32px; text-align: center;
+  }
+  .intro-strip p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(15px, 2.2vw, 20px);
+    font-weight: 300; font-style: italic;
+    color: var(--parchment); letter-spacing: 0.04em;
+    line-height: 1.6; max-width: 680px; margin: 0 auto;
+  }
+  .intro-strip strong { color: var(--gold-light); font-weight: 400; font-style: normal; }
+
+  /* ── FAQ SECTION ── */
+  .faq-section { padding: 80px 0 100px; background: var(--cream); }
+  .faq-header { text-align: center; margin-bottom: 64px; }
+  .faq-header .section-rule { margin: 22px auto; }
+
+  /* Category label */
+  .faq-category {
+    font-size: 9px; font-weight: 500; letter-spacing: 0.28em;
+    text-transform: uppercase; color: var(--gold);
+    margin: 56px 0 24px; padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .faq-category:first-of-type { margin-top: 0; }
+
+  /* Accordion items */
+  .faq-item {
+    border-bottom: 1px solid var(--rule);
+    background: white;
+    margin-bottom: 2px;
+  }
+  .faq-question {
+    width: 100%; background: none; border: none;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 24px 28px; cursor: pointer;
+    text-align: left; gap: 20px;
+    transition: background 0.2s;
+  }
+  .faq-question:hover { background: rgba(201,168,76,0.04); }
+  .faq-q-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 400; color: var(--navy);
+    line-height: 1.3; flex: 1;
+  }
+  .faq-icon {
+    width: 28px; height: 28px; flex-shrink: 0;
+    border: 1px solid var(--rule); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s;
+    color: var(--gold); font-size: 18px; line-height: 1;
+  }
+  .faq-item.open .faq-icon { background: var(--navy); border-color: var(--navy); color: var(--parchment); transform: rotate(45deg); }
+  .faq-answer {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1), padding 0.3s;
+    padding: 0 28px;
+  }
+  .faq-item.open .faq-answer { max-height: 400px; padding: 0 28px 28px; }
+  .faq-answer p {
+    font-size: 14px; font-weight: 300; line-height: 1.85;
+    color: #3d3628;
+  }
+  .faq-answer p + p { margin-top: 12px; }
+
+  /* ── STILL HAVE QUESTIONS ── */
+  .still-questions {
+    padding: 80px 0;
+    background: var(--warm-white);
+    text-align: center;
+  }
+  .still-questions .section-rule { margin: 22px auto; }
+  .still-questions p {
+    font-size: 15px; font-weight: 300; line-height: 1.8;
+    color: var(--muted); max-width: 480px; margin: 0 auto 36px;
+  }
+  .btn-primary {
+    display: inline-block; padding: 16px 44px;
+    background: var(--navy); color: var(--parchment);
+    font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 500;
+    letter-spacing: 0.26em; text-transform: uppercase;
+    text-decoration: none; border: 2px solid var(--navy);
+    transition: all 0.25s; margin: 0 8px;
+  }
+  .btn-primary:hover { background: var(--navy-deep); }
+  .btn-ghost {
+    display: inline-block; padding: 16px 44px;
+    background: transparent; color: var(--navy);
+    font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 500;
+    letter-spacing: 0.26em; text-transform: uppercase;
+    text-decoration: none; border: 1.5px solid var(--sand);
+    transition: all 0.25s; margin: 0 8px;
+  }
+  .btn-ghost:hover { border-color: var(--gold); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy); padding: 56px 0 32px; border-top: 1px solid rgba(255,255,255,0.06); }
+  .footer-inner { max-width: 960px; margin: 0 auto; padding: 0 32px; }
+  .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
+  .footer-brand-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--parchment); margin-bottom: 12px; }
+  .footer-tagline { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .footer-desc { font-size: 13px; color: rgba(242,235,224,0.5); line-height: 1.75; max-width: 260px; }
+  .footer-col h5 { font-size: 9px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul li a { font-size: 13px; color: rgba(242,235,224,0.6); text-decoration: none; transition: color 0.2s; }
+  .footer-col ul li a:hover { color: var(--parchment); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 28px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .footer-copy { font-size: 11px; color: rgba(242,235,224,0.35); letter-spacing: 0.06em; }
+  .footer-sub-links { display: flex; gap: 24px; }
+  .footer-sub-links a { font-size: 10px; color: rgba(242,235,224,0.35); text-decoration: none; letter-spacing: 0.1em; transition: color 0.2s; }
+  .footer-sub-links a:hover { color: var(--gold); }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    nav { padding: 0 20px; }
+    .nav-links { display: none; flex-direction: column; position: fixed; top: 68px; left: 0; right: 0; background: var(--cream); padding: 24px; border-bottom: 1px solid var(--rule); gap: 20px; }
+    .nav-links.open { display: flex; }
+    .nav-toggle { display: block; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    .footer-brand-col { grid-column: span 2; }
+    .btn-primary, .btn-ghost { display: block; margin: 8px auto; text-align: center; }
+  }
+
+  /* ── PRIVACY POLICY ── */
+  .policy-section { padding: 72px 0 100px; background: var(--cream); }
+  .policy-updated { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 36px; }
+  .policy-section h2 {
+    font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 400;
+    color: var(--navy); margin: 44px 0 12px; line-height: 1.2;
+  }
+  .policy-section h2::after { content: ''; display: block; width: 36px; height: 1px; background: var(--gold); margin-top: 12px; }
+  .policy-section p, .policy-section li { font-size: 15px; font-weight: 300; line-height: 1.85; color: var(--text, #2a2a2a); }
+  .policy-section p + p { margin-top: 12px; }
+  .policy-section ul { margin: 10px 0 0 22px; }
+  .policy-section li { margin-bottom: 6px; }
+  .policy-section a { color: var(--navy); border-bottom: 1px solid var(--gold); text-decoration: none; }
+  .policy-section a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a href="index.html" class="nav-brand">
+    <span class="bp-mono">BP</span>
+    Boundless Pursuit
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#vision">Our Vision</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#destinations">Destinations</a></li>
+    <li><a href="our-story.html">Meet Us</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="https://secure.foratravel.com/intake/boundlesspursuit/zMFtqhfPAv" target="_blank" rel="noopener" class="nav-cta">Plan My Trip</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <svg class="hero-svg" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="wc" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    </defs>
+    <ellipse cx="130" cy="200" rx="110" ry="85" fill="#7fa8bf" opacity="0.16" filter="url(#wc)"/>
+    <ellipse cx="820" cy="180" rx="160" ry="90" fill="#7fa8bf" opacity="0.14" filter="url(#wc)"/>
+    <ellipse cx="36" cy="460" rx="100" ry="60" fill="#1b2a4a" opacity="0.14" filter="url(#wc)"/>
+    <path d="M 100 420 Q 320 260 580 280 Q 820 298 1100 140" fill="none" stroke="#c9a84c" stroke-width="2" opacity="0.5"/>
+    <g transform="translate(1100,140) rotate(60.6)">
+      <ellipse cx="0" cy="0" rx="3" ry="11" fill="#c9a84c" opacity="0.9"/>
+      <polygon points="0,-2 15,7 13,9 0,4 -13,9 -15,7" fill="#c9a84c" opacity="0.9"/>
+      <polygon points="0,7 7,13 6,14.5 0,11 -6,14.5 -7,13" fill="#c9a84c" opacity="0.85"/>
+    </g>
+    <path d="M 60 300 Q 300 180 560 240 Q 780 290 1050 180" fill="none" stroke="#1b2a4a" stroke-width="0.9" stroke-dasharray="7,6" opacity="0.10"/>
+    <circle cx="55" cy="440" r="2.5" fill="#c9a84c" opacity="0.4"/>
+    <circle cx="72" cy="458" r="1.8" fill="#c9a84c" opacity="0.3"/>
+    <line x1="55" y1="440" x2="72" y2="458" stroke="#c9a84c" stroke-width="0.5" opacity="0.22"/>
+  </svg>
+  <div class="hero-content">
+    <h1 class="hero-brand">Privacy Policy</h1>
+    <div class="hero-rule-row">
+      <span class="line"></span>
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><polygon points="8,0 9.5,6.5 16,8 9.5,9.5 8,16 6.5,9.5 0,8 6.5,6.5" fill="#c9a84c" opacity="0.85"/></svg>
+      <span class="line"></span>
+    </div>
+    <p class="hero-sub">Your trust matters to us. Here is how we care for your information.</p>
+  </div>
+</section>
+
+<!-- ── POLICY ── -->
+<section class="policy-section">
+  <div class="section-inner">
+    <p class="policy-updated">Last updated: December 31, 2026</p>
+
+    <p>Boundless Pursuit is a travel consulting business based in San Diego, California, run by Annie Vo Crawford and Ian Crawford. We are independent travel advisors affiliated with Fora Travel. When you reach out to us, you trust us with personal details, and we take that seriously. This page explains what we collect, why we collect it, and the choices you have.</p>
+
+    <h2>Information we collect</h2>
+    <p>We collect only what we need to plan your travel and to stay in touch with you. Depending on how you work with us, this may include:</p>
+    <ul>
+      <li><strong>Contact details:</strong> your name, email address, and phone number.</li>
+      <li><strong>Trip details:</strong> destinations, dates, budget, travel style, preferences, and who is traveling with you.</li>
+      <li><strong>Booking details:</strong> information that airlines, hotels and other suppliers require to make a reservation, such as names as they appear on travel documents, dates of birth, and loyalty program numbers.</li>
+      <li><strong>Messages:</strong> what you share in emails, forms, and conversations with us.</li>
+    </ul>
+    <p>Please do not send passport numbers, payment card numbers, or other highly sensitive details by ordinary email or through our website's contact form. If we need them to complete a booking, we will let you know a secure way to share them.</p>
+
+    <h2>How you share information with us</h2>
+    <ul>
+      <li><strong>Our travel intake form.</strong> The "Plan My Trip" form is hosted by Fora Travel, Inc. Information you enter there is collected and stored by Fora on our behalf, and is also governed by <a href="https://www.foratravel.com/legal/privacy-policy-traveler" target="_blank" rel="noopener">Fora's privacy policy</a>.</li>
+      <li><strong>Our website contact form.</strong> Messages sent through the "Get in Touch" form are delivered to us by Formspree, a form-handling service, and arrive in our email inbox.</li>
+      <li><strong>Email and social media.</strong> If you write to us at travel@theboundlesspursuit.com or message us on Instagram, we receive whatever you send.</li>
+    </ul>
+
+    <h2>How we use your information</h2>
+    <ul>
+      <li>To respond to your questions and inquiries.</li>
+      <li>To design, price, and book your trip, and to support you while you travel.</li>
+      <li>To send you information about your trip, such as itineraries and confirmations.</li>
+      <li>To keep records related to your bookings and to meet legal and business requirements.</li>
+    </ul>
+    <p>We will not use your information for marketing emails unless you have asked to hear from us, and you can opt out at any time.</p>
+
+    <h2>Who we share it with</h2>
+    <p>We share your information only as needed to carry out your travel plans. That may include Fora Travel, and the airlines, hotels, tour operators, transportation providers and other suppliers who confirm your reservations. These companies have their own privacy practices once they receive your information. We also use service providers, such as our email provider and Formspree, to run our business.</p>
+    <p><strong>We do not sell your personal information.</strong></p>
+    <p>We may also disclose information if the law requires it, or to protect the rights and safety of our clients, our business, or others.</p>
+
+    <h2>Our website</h2>
+    <p>Our website does not use advertising trackers or analytics tools. It is hosted on GitHub Pages, and like most websites, its host and the font provider we use (Google Fonts) may receive basic technical information such as your IP address and browser type when your browser loads a page. Links on our site, including those to Fora Travel and Instagram, lead to other websites that have their own privacy practices.</p>
+
+    <h2>How long we keep your information</h2>
+    <p>We keep your information for as long as we need it to serve you and to keep reasonable business and legal records. After that, we delete it or remove identifying details where we reasonably can.</p>
+
+    <h2>How we protect it</h2>
+    <p>We use reasonable safeguards to protect your information, including limiting who has access to it. No method of sending or storing information is completely secure, so we cannot promise absolute security, but we handle your details with care.</p>
+
+    <h2>Your choices and rights</h2>
+    <p>You may ask us at any time to tell you what personal information we hold about you, to correct it, or to delete it, and you may ask us to stop contacting you. Just email us at <a href="mailto:travel@theboundlesspursuit.com">travel@theboundlesspursuit.com</a>. We may need to keep certain records for legal reasons or to complete a booking that is already in progress.</p>
+
+    <h2>Notice for California residents</h2>
+    <p>If you live in California, you have the right to know what personal information we collect and how we use it, to request that we delete or correct it, and to be free from discrimination for exercising these rights. We do not sell or share your personal information for advertising. To make a request, contact us using the email above.</p>
+
+    <h2>Children</h2>
+    <p>Our services are meant for adults. We do not knowingly collect information directly from anyone under 18. If you are booking travel for children, we will collect only the details needed for their reservations from you, as their parent or guardian.</p>
+
+    <h2>Seller of Travel</h2>
+    <p>California Seller of Travel Registration No. 2151995-50 (Fora Travel).</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. When we do, we will change the date at the top of this page.</p>
+
+    <h2>Contact us</h2>
+    <p>Questions about this policy or your information? We are happy to help.<br>
+    Boundless Pursuit, San Diego, California<br>
+    <a href="mailto:travel@theboundlesspursuit.com">travel@theboundlesspursuit.com</a></p>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand-name">Boundless Pursuit</div>
+        <div class="footer-tagline">Explore More · Connect Deeper · Remember Forever</div>
+        <p class="footer-desc">Travel consulting for the discerning traveler. We craft meaningful journeys wherever your curiosity takes you — with care, precision, and a deep love of the world.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html#vision">Our Vision</a></li>
+          <li><a href="our-story.html">Meet Us</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#destinations">Destinations</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#">Bespoke Itineraries</a></li>
+          <li><a href="#">Accommodation Curation</a></li>
+          <li><a href="#">Flight Management</a></li>
+          <li><a href="#">Excursions</a></li>
+          <li><a href="#">Special Occasions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:travel@theboundlesspursuit.com">travel@theboundlesspursuit.com</a></li>
+          <li><a href="https://www.instagram.com/boundlesspursuittravel/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Boundless Pursuit. All rights reserved.</span>
+      <div class="footer-sub-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
+</script>
+</body>
+</html>
