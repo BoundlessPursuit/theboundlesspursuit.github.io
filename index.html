@@ -1545,40 +1545,11 @@
       </div>
 
       <div class="reveal" style="transition-delay:0.15s;">
-        <form id="contactForm" action="https://formspree.io/f/xvzjwdko" method="POST">
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label">First Name</label>
-              <input type="text" name="first_name" class="form-input" placeholder="Your first name" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Last Name</label>
-              <input type="text" name="last_name" class="form-input" placeholder="Your last name" required>
-            </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Email Address</label>
-            <input type="email" name="email" class="form-input" placeholder="your@email.com" required>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Dream Destination or Trip Type</label>
-            <input type="text" name="destination" class="form-input" placeholder="e.g. Italy, Safari, Honeymoon, Family Adventure…">
-          </div>
-          <div class="form-group">
-            <label class="form-label">Tell Us More</label>
-            <textarea name="message" class="form-input" placeholder="Share your travel wishes, questions, or anything you'd like us to know. There are no wrong answers here."></textarea>
-          </div>
-          <!-- Formspree spam protection -->
-          <input type="hidden" name="_subject" value="New Inquiry — Boundless Pursuit">
-          <input type="hidden" name="_next" value="https://www.theboundlesspursuit.com">
-          <button type="submit" class="form-submit">Send My Inquiry</button>
-        </form>
-        <div class="form-success" id="formSuccess">
-          <div class="fs-icon">✦</div>
-          <h4>Thank You for Reaching Out</h4>
-          <p>We are so glad you're here. We will be in touch within 48 hours to begin planning your journey — we can't wait to hear more about your travel dreams.</p>
-          <button onclick="document.getElementById('formSuccess').style.display='none'; document.getElementById('contactForm').style.display='block'; document.getElementById('contactForm').reset(); window.scrollTo({top: 0, behavior: 'smooth'});" style="margin-top:20px; background:transparent; border:1px solid var(--gold); color:var(--navy); font-family:'Jost',sans-serif; font-size:11px; font-weight:500; letter-spacing:0.15em; text-transform:uppercase; padding:12px 28px; cursor:pointer; transition:all 0.3s;" onmouseover="this.style.background='var(--navy)';this.style.color='var(--cream)';" onmouseout="this.style.background='transparent';this.style.color='var(--navy)';">Return to Site</button>
+        <div style="background:rgba(255,255,255,0.55); border:1px solid rgba(201,168,76,0.35); border-top:2px solid var(--gold); padding:56px 44px; text-align:center;">
+          <h3 class="display-heading" style="font-size:34px; margin-bottom:16px;">Send us a <em>message</em></h3>
+          <div class="section-rule" style="margin:0 auto 24px;"></div>
+          <p class="body-text" style="margin-bottom:32px;">Share a few details through our secure form, and we will be in touch within 48 hours.</p>
+          <a href="https://app.tern.travel/public/forms/zItjrWe_8ctN883rCtMNww/responses/new" target="_blank" rel="noopener" class="btn-primary">Send a Message</a>
         </div>
       </div>
     </div>
@@ -1677,17 +1648,6 @@
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
   }, { threshold: 0.1 });
   document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-  // Form success message handler
-  const form = document.getElementById('contactForm');
-  if (form) {
-    form.addEventListener('submit', function() {
-      setTimeout(function() {
-        document.getElementById('contactForm').style.display = 'none';
-        document.getElementById('formSuccess').style.display = 'block';
-      }, 800);
-    });
-  }
 
   // Smooth active nav
   const sections = document.querySelectorAll('section[id], .about[id]');
