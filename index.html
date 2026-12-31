@@ -533,7 +533,12 @@
     transition: background 0.3s, border-color 0.3s;
     cursor: default;
   }
-  .dest-card:hover { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.5); }
+  .dest-card-cta {
+    display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px;
+    text-decoration: none; cursor: pointer;
+  }
+  .dest-card-cta:hover { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.5); }
+  .dest-card-cta:hover .dest-cta-link { border-bottom-color: var(--gold); }
   .dest-region {
     font-size: 9px;
     font-weight: 500;
@@ -1368,10 +1373,10 @@
         <div class="dest-name">European Alps & Ski Country</div>
         <div class="dest-note">Powder runs, alpine lodges, world-class skiing & après-ski culture</div>
       </div>
-      <div class="dest-card" style="display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;">
+      <a href="https://secure.foratravel.com/intake/boundlesspursuit/zMFtqhfPAv" target="_blank" rel="noopener" class="dest-card dest-card-cta">
         <div style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--parchment);opacity:0.6;">Your dream destination</div>
-        <a href="https://secure.foratravel.com/intake/boundlesspursuit/zMFtqhfPAv" target="_blank" rel="noopener" style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,168,76,0.4);padding-bottom:2px;">Tell us where →</a>
-      </div>
+        <span class="dest-cta-link" style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(201,168,76,0.4);padding-bottom:2px;">Tell us where →</span>
+      </a>
     </div>
   </div>
 </section>
