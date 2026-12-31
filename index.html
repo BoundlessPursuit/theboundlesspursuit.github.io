@@ -533,6 +533,10 @@
     transition: background 0.3s, border-color 0.3s;
     cursor: default;
   }
+  .dest-card:not(.dest-card-cta) { border-top: 2px solid rgba(201,168,76,0.75); }
+  .dest-card.reveal.visible { animation: destIn 0.7s ease both; animation-delay: var(--d, 0s); }
+  @keyframes destIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .dest-card.reveal.visible { animation: none; } }
   .dest-card-cta {
     display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px;
     text-decoration: none; cursor: pointer;
@@ -1334,48 +1338,48 @@
       <div class="section-rule"></div>
       <p class="body-text">Through our global network of trusted partners and suppliers, we can craft journeys across every corner of the world. Below are just a few of the regions we're most excited to explore with you — though we'll gladly take you anywhere the map leads.</p>
     </div>
-    <div class="dest-grid reveal" style="transition-delay:0.15s;">
-      <div class="dest-card">
+    <div class="dest-grid">
+      <div class="dest-card reveal" style="--d:0.00s;">
         <div class="dest-region">Europe</div>
         <div class="dest-name">Amalfi Coast & Italian Riviera</div>
         <div class="dest-note">Sun-drenched cliffs, ancient villages, world-class cuisine</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.12s;">
         <div class="dest-region">Asia Pacific</div>
         <div class="dest-name">Japan & Southeast Asia</div>
         <div class="dest-note">Cultural depth, serene temples, vibrant city life</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.24s;">
         <div class="dest-region">Africa</div>
         <div class="dest-name">Safari & East Africa</div>
         <div class="dest-note">Wildlife encounters, open skies, conservation lodges</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.36s;">
         <div class="dest-region">Americas</div>
         <div class="dest-name">Patagonia & South America</div>
         <div class="dest-note">Glaciers, rainforests, ancient civilizations</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.48s;">
         <div class="dest-region">Middle East</div>
         <div class="dest-name">Jordan & the Gulf</div>
         <div class="dest-note">Desert wonders, ancient ruins, modern luxury</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.60s;">
         <div class="dest-region">Oceania</div>
         <div class="dest-name">New Zealand & The Pacific</div>
         <div class="dest-note">Breathtaking landscapes, island retreats, adventure awaits</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.72s;">
         <div class="dest-region">Caribbean</div>
         <div class="dest-name">Private Islands & Resorts</div>
         <div class="dest-note">Turquoise waters, seclusion, effortless luxury</div>
       </div>
-      <div class="dest-card">
+      <div class="dest-card reveal" style="--d:0.84s;">
         <div class="dest-region">Alps & Mountain Resorts</div>
         <div class="dest-name">European Alps & Ski Country</div>
         <div class="dest-note">Powder runs, alpine lodges, world-class skiing & après-ski culture</div>
       </div>
-      <a href="https://secure.foratravel.com/intake/boundlesspursuit/zMFtqhfPAv" target="_blank" rel="noopener" class="dest-card dest-card-cta">
+      <a href="https://secure.foratravel.com/intake/boundlesspursuit/zMFtqhfPAv" target="_blank" rel="noopener" class="dest-card dest-card-cta reveal" style="--d:1.2s;">
         <div style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--parchment);opacity:0.6;">Your dream destination</div>
         <span class="dest-cta-link" style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(201,168,76,0.4);padding-bottom:2px;">Tell us where →</span>
       </a>
