@@ -643,6 +643,8 @@
     gap: 24px;
   }
   .test-card {
+    display: flex;
+    flex-direction: column;
     background: white;
     padding: 40px 32px;
     border-top: 2px solid var(--rule);
@@ -659,7 +661,7 @@
     line-height: 1.75;
     margin-bottom: 28px;
   }
-  .test-divider { width: 30px; height: 1px; background: var(--gold); margin: 0 auto 16px; }
+  .test-divider { width: 30px; height: 1px; background: var(--gold); margin: auto auto 16px; flex-shrink: 0; }
   .test-name {
     text-align: center;
     font-size: 11px;
