@@ -1459,13 +1459,20 @@
       Copy one whole "test-card" block below, paste it after the last one,
       and change the quote, stars, name and trip. Two or three cards sit side by side.
     -->
-    <div class="test-grid" style="grid-template-columns: 1fr;">
-      <div class="test-card reveal" style="text-align:center; padding: 60px 48px; border-top: 2px solid var(--gold); max-width: 680px; margin: 0 auto;">
-        <div class="test-stars" style="position:static; font-size:16px; margin-bottom:24px;">★★★★★</div>
-        <p class="test-quote" style="font-size: 22px; line-height: 1.7; color: var(--navy);">"Thank you to Boundless Pursuit for making my first experience with a travel agency easy, seamless and fun! The attention to detail from start to finish felt like an elevated experience. I would highly recommend this to everyone who is looking to book any type of trip!"</p>
-        <div class="test-divider" style="margin: 24px auto;"></div>
+    <div class="test-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+      <div class="test-card reveal">
+        <div class="test-stars" style="position:static; margin-bottom:16px;">★★★★★</div>
+        <p class="test-quote">"Thank you to Boundless Pursuit for making my first experience with a travel agency easy, seamless and fun! The attention to detail from start to finish felt like an elevated experience. I would highly recommend this to everyone who is looking to book any type of trip!"</p>
+        <div class="test-divider"></div>
         <div class="test-name">Kate</div>
         <div class="test-trip">Vancouver &amp; Victoria, Canada</div>
+      </div>
+      <div class="test-card reveal" style="transition-delay:0.1s;">
+        <div class="test-stars" style="position:static; margin-bottom:16px;">★★★★★</div>
+        <p class="test-quote">"Big Shoutout to Boundless Pursuit for making it all so seamless"</p>
+        <div class="test-divider"></div>
+        <div class="test-name">Gina</div>
+        <div class="test-trip">Los Cabos, Mexico</div>
       </div>
     </div>
   </div>
